@@ -1,0 +1,58 @@
+{
+  "theme": "Light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "vibe": "Premium, $10k look, Editorial, Confident, Architectural. Driving school elevated to a luxury service.",
+  "color_palette": {
+    "base_bg": "bg-[#F9F9F8]",
+    "surface": "bg-white",
+    "primary": "bg-[#0A0A0A]",
+    "primary_text": "text-[#0A0A0A]",
+    "secondary_text": "text-zinc-500",
+    "accent": "bg-[#E63946]", 
+    "accent_hover": "bg-[#D62828]",
+    "border": "border-zinc-200"
+  },
+  "typography": {
+    "heading_font": "font-sans (Cabinet Grotesk)",
+    "body_font": "font-body (Satoshi)",
+    "rules": {
+      "h1": "text-5xl md:text-7xl tracking-tighter font-black",
+      "h2": "text-3xl md:text-4xl tracking-tight font-bold",
+      "h3": "text-xl md:text-2xl font-bold",
+      "body": "text-base leading-relaxed text-zinc-600",
+      "overline": "uppercase tracking-[0.2em] text-xs font-bold text-zinc-500"
+    }
+  },
+  "layout_spacing": {
+    "section_padding": "py-24 md:py-32",
+    "container": "container mx-auto px-6 md:px-12 lg:px-24",
+    "bento_gap": "gap-8 md:gap-12"
+  },
+  "components": {
+    "header": "Crystal Glassmorphism (backdrop-blur-2xl bg-white/70 border-b border-black/5). Prominent CTA to Call: 9024417435. Typographic Logo: 'NONSTOP.' in font-black.",
+    "hero": "Editorial full-height split or massive text. Background uses `hero_background` with a `bg-white/40` to `bg-white/80` gradient overlay so the text is crisp. H1: 'Master the Road.', Subtext: 'Halifax’s premier driving academy.' No cheesy cars.",
+    "about_us": "Bento Grid Mode A. 3 cells for the instructors: Taimoor Aslam, Isma Taimoor, Haider Ali Taimoor. Use `about_images` respectively. Generous internal padding (p-8).",
+    "pricing_packages": "3 distinct layout blocks (not standard cards). The 'Full Driving Course' ($650) is the dominant visual. 'In-person Instruction' ($50/hr) and 'Road Test' ($120) are secondary. High contrast, sharp 1px borders (border-black/10).",
+    "testimonials": "Editorial Ribbon Marquee. Massive Serif/Sans quotes, gap-32 between items. Slow drift.",
+    "faq": "Shadcn Accordion. 1px bottom border per item, no background box. Clean, bold questions.",
+    "contact": "Deep dark section (bg-[#0A0A0A]). White text. Premium form styling (Shadcn customized with border-white/20). Big bold phone number (9024417435) and email (nonstopdrivingschool55555@gmail.com)."
+  },
+  "media": {
+    "hero_background": "https://images.unsplash.com/photo-1774500724179-8e18ebde24a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxIYWxpZmF4JTIwTm92YSUyMFNjb3RpYSUyMGNvYXN0bGluZXxlbnwwfHx8fDE3NzU0MzQ2ODl8MA&ixlib=rb-4.1.0&q=85",
+    "about_images": [
+      "https://images.pexels.com/photos/8617732/pexels-photo-8617732.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.unsplash.com/photo-1688760117901-80c2b895d9d6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxjb25maWRlbnQlMjBoYXBweSUyMHN0dWRlbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzU0MzQ2ODl8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1688760118060-16d6a92dd16c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxjb25maWRlbnQlMjBoYXBweSUyMHN0dWRlbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzU0MzQ2ODl8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "scenic_road": "https://images.unsplash.com/photo-1569261661123-222fc297a459?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMHNjZW5pYyUyMHJvYWQlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzc1NDM0Njg5fDA&ixlib=rb-4.1.0&q=85",
+    "halifax_architecture": "https://images.unsplash.com/photo-1742166474410-534f5b863982?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwxfHxIYWxpZmF4JTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc3NTQzNDcwOXww&ixlib=rb-4.1.0&q=85",
+    "steering_wheel": "https://images.unsplash.com/photo-1765460077006-3c3c713ed621?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwc3RlZXJpbmclMjB3aGVlbCUyMHRleHR1cmV8ZW58MHx8fHwxNzc1NDM0NzA5fDA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Inject this import at the top of index.css to get the $10k premium look: `@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@900,100,200,300,400,500,700,800&f[]=satoshi@900,700,500,300,400&display=swap');` and map them in tailwind.config.js (fontFamily: { sans: ['Cabinet Grotesk', 'sans-serif'], body: ['Satoshi', 'sans-serif'] }).",
+    "NO online booking functionality! The user explicitly requested 'no online booking book from the number'. Everywhere a CTA would normally go to a checkout or booking modal, it MUST instead open a `tel:9024417435` link or pop up a simple instruction to call.",
+    "Use pure HTML + Tailwind for structural/marketing layouts (Hero, Bento Grid) rather than forcing Shadcn Cards everywhere. Use Shadcn exclusively for the Form, Accordion (FAQ), and inputs.",
+    "Do NOT use cars in imagery as explicitly forbidden. Rely on the provided images (coastal, scenic road, steering wheel texture, portraits).",
+    "Include data-testid on all interactive elements (buttons, form fields, accordion triggers)."
+  ]
+}
