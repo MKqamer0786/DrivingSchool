@@ -4,7 +4,6 @@ import Hero from "./components/Hero";
 import WhyChoose from "./components/WhyChoose";
 import About from "./components/About";
 import Pricing from "./components/Pricing";
-import Testimonials from "./components/Testimonials";
 import CTABanner from "./components/CTABanner";
 import FAQ from "./components/FAQ";
 import Contact from "./components/Contact";
@@ -18,7 +17,6 @@ function App() {
       <WhyChoose />
       <About />
       <Pricing />
-      <Testimonials />
       <CTABanner />
       <FAQ />
       <Contact />

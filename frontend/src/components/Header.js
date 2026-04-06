@@ -13,7 +13,6 @@ const Header = () => {
   const navLinks = [
     { label: "About", href: "#about" },
     { label: "Pricing", href: "#pricing" },
-    { label: "Testimonials", href: "#testimonials" },
     { label: "FAQ", href: "#faq" },
     { label: "Contact", href: "#contact" },
   ];

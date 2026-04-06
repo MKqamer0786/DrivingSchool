@@ -19,7 +19,7 @@ const Footer = () => {
           <div>
             <p className="font-sans font-bold text-white mb-4">Quick Links</p>
             <ul className="space-y-3">
-              {["About", "Pricing", "Testimonials", "FAQ", "Contact"].map((link) => (
+              {["About", "Pricing", "FAQ", "Contact"].map((link) => (
                 <li key={link}>
                   <button
                     data-testid={`footer-link-${link.toLowerCase()}`}

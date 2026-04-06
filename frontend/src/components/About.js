@@ -5,19 +5,16 @@ const instructors = [
     name: "Taimoor Aslam",
     role: "Lead Instructor & Founder",
     description: "Certified driving instructor with years of experience helping new drivers build confidence on Halifax roads. Specializes in comprehensive driving courses and defensive driving techniques.",
-    image: "https://images.pexels.com/photos/8617732/pexels-photo-8617732.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
   },
   {
     name: "Isma Taimoor",
     role: "Senior Instructor",
     description: "Passionate about road safety education with expertise in helping nervous first-time drivers. Known for patient, step-by-step instruction methods tailored to each student's learning pace.",
-    image: "https://images.unsplash.com/photo-1688760117901-80c2b895d9d6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxjb25maWRlbnQlMjBoYXBweSUyMHN0dWRlbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzU0MzQ2ODl8MA&ixlib=rb-4.1.0&q=85",
   },
   {
     name: "Haider Ali Taimoor",
     role: "Instructor",
     description: "Brings energy and modern teaching techniques to every lesson. Expert in highway driving preparation, parking strategies, and road test readiness for HRM locations.",
-    image: "https://images.unsplash.com/photo-1688760118060-16d6a92dd16c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxjb25maWRlbnQlMjBoYXBweSUyMHN0dWRlbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzU0MzQ2ODl8MA&ixlib=rb-4.1.0&q=85",
   },
 ];
 
@@ -58,20 +55,18 @@ const About = () => {
           </h2>
         </div>
 
-        {/* Bento Grid */}
+        {/* Instructor Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
           {instructors.map((instructor, idx) => (
             <div
               key={instructor.name}
               data-testid={`instructor-card-${idx}`}
-              className={`fade-up group ${idx === 0 ? 'delay-100' : idx === 1 ? 'delay-200' : 'delay-300'}`}
+              className={`fade-up group p-8 rounded-2xl border border-black/5 bg-white hover:shadow-xl hover:shadow-black/5 transition-all duration-500 hover:-translate-y-1 ${idx === 0 ? 'delay-100' : idx === 1 ? 'delay-200' : 'delay-300'}`}
             >
-              <div className="img-zoom rounded-2xl mb-6 aspect-[4/5] bg-zinc-100">
-                <img
-                  src={instructor.image}
-                  alt={instructor.name}
-                  className="w-full h-full object-cover rounded-2xl"
-                />
+              <div className="w-16 h-16 rounded-2xl bg-[#E63946]/10 flex items-center justify-center mb-6">
+                <span className="font-sans font-black text-xl text-[#E63946]">
+                  {instructor.name.split(" ").map(n => n[0]).join("")}
+                </span>
               </div>
               <h3 className="font-sans text-xl md:text-2xl font-bold text-[#0A0A0A] mb-1">
                 {instructor.name}
