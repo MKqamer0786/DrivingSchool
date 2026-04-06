@@ -3,7 +3,7 @@ import { Input } from "../components/ui/input";
 import { Textarea } from "../components/ui/textarea";
 import { Label } from "../components/ui/label";
 import axios from "axios";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
@@ -89,18 +89,6 @@ const Contact = () => {
                   <p className="font-body text-sm text-zinc-500">Service Area</p>
                   <p className="font-body text-base text-white">
                     Halifax, Dartmouth & all HRM
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0">
-                  <Clock className="w-5 h-5 text-white" />
-                </div>
-                <div>
-                  <p className="font-body text-sm text-zinc-500">Hours</p>
-                  <p className="font-body text-base text-white">
-                    Mon - Sun: 8:00 AM - 8:00 PM
                   </p>
                 </div>
               </div>
