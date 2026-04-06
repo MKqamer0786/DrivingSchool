@@ -68,16 +68,16 @@ const Hero = () => {
         {/* Stats row */}
         <div className="mt-20 grid grid-cols-3 gap-8 max-w-lg">
           <div>
-            <p className="font-sans font-black text-3xl md:text-4xl text-[#0A0A0A]">500+</p>
-            <p className="font-body text-sm text-zinc-500 mt-1">Students Trained</p>
+            <p className="font-sans font-black text-3xl md:text-4xl text-[#0A0A0A]">All HRM</p>
+            <p className="font-body text-sm text-zinc-500 mt-1">Locations Covered</p>
           </div>
           <div>
-            <p className="font-sans font-black text-3xl md:text-4xl text-[#0A0A0A]">98%</p>
-            <p className="font-body text-sm text-zinc-500 mt-1">Pass Rate</p>
+            <p className="font-sans font-black text-3xl md:text-4xl text-[#0A0A0A]">7 Days</p>
+            <p className="font-body text-sm text-zinc-500 mt-1">A Week Available</p>
           </div>
           <div>
-            <p className="font-sans font-black text-3xl md:text-4xl text-[#0A0A0A]">5+</p>
-            <p className="font-body text-sm text-zinc-500 mt-1">Years Experience</p>
+            <p className="font-sans font-black text-3xl md:text-4xl text-[#0A0A0A]">3</p>
+            <p className="font-body text-sm text-zinc-500 mt-1">Certified Instructors</p>
           </div>
         </div>
       </div>
