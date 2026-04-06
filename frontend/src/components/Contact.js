@@ -1,32 +1,6 @@
-import { useState } from "react";
-import { Input } from "../components/ui/input";
-import { Textarea } from "../components/ui/textarea";
-import { Label } from "../components/ui/label";
-import axios from "axios";
 import { MapPin, Phone, Mail } from "lucide-react";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
-
 const Contact = () => {
-  const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
-  const [status, setStatus] = useState(null);
-  const [loading, setLoading] = useState(false);
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setLoading(true);
-    try {
-      await axios.post(`${API}/contact`, form);
-      setStatus("success");
-      setForm({ name: "", email: "", phone: "", message: "" });
-    } catch {
-      setStatus("error");
-    } finally {
-      setLoading(false);
-      setTimeout(() => setStatus(null), 5000);
-    }
-  };
 
   return (
     <section
@@ -95,91 +69,29 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Right: Form */}
-          <div>
-            <form
-              onSubmit={handleSubmit}
-              data-testid="contact-form"
-              className="space-y-6"
+          {/* Right: Contact Info */}
+          <div className="flex flex-col justify-center">
+            <p className="font-body text-lg text-zinc-400 mb-8">
+              Have questions or ready to get started? Reach out to us directly.
+            </p>
+            <a
+              href="tel:9024417435"
+              data-testid="contact-call-cta"
+              className="inline-flex items-center justify-center gap-3 bg-[#E63946] hover:bg-[#D62828] text-white font-body font-bold text-lg px-8 py-5 rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-red-500/30 hover:-translate-y-0.5 mb-6"
             >
-              <div>
-                <Label htmlFor="name" className="font-body text-sm text-zinc-400 mb-2 block">
-                  Full Name
-                </Label>
-                <Input
-                  id="name"
-                  data-testid="contact-name-input"
-                  placeholder="Your name"
-                  value={form.name}
-                  onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  required
-                  className="bg-white/5 border-white/20 text-white placeholder:text-zinc-600 font-body h-12 focus:border-[#E63946] focus:ring-[#E63946]"
-                />
-              </div>
-              <div>
-                <Label htmlFor="email" className="font-body text-sm text-zinc-400 mb-2 block">
-                  Email
-                </Label>
-                <Input
-                  id="email"
-                  type="email"
-                  data-testid="contact-email-input"
-                  placeholder="your@email.com"
-                  value={form.email}
-                  onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  required
-                  className="bg-white/5 border-white/20 text-white placeholder:text-zinc-600 font-body h-12 focus:border-[#E63946] focus:ring-[#E63946]"
-                />
-              </div>
-              <div>
-                <Label htmlFor="phone" className="font-body text-sm text-zinc-400 mb-2 block">
-                  Phone (optional)
-                </Label>
-                <Input
-                  id="phone"
-                  type="tel"
-                  data-testid="contact-phone-input"
-                  placeholder="(902) 000-0000"
-                  value={form.phone}
-                  onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                  className="bg-white/5 border-white/20 text-white placeholder:text-zinc-600 font-body h-12 focus:border-[#E63946] focus:ring-[#E63946]"
-                />
-              </div>
-              <div>
-                <Label htmlFor="message" className="font-body text-sm text-zinc-400 mb-2 block">
-                  Message
-                </Label>
-                <Textarea
-                  id="message"
-                  data-testid="contact-message-input"
-                  placeholder="Tell us about your driving goals..."
-                  value={form.message}
-                  onChange={(e) => setForm({ ...form, message: e.target.value })}
-                  required
-                  rows={5}
-                  className="bg-white/5 border-white/20 text-white placeholder:text-zinc-600 font-body resize-none focus:border-[#E63946] focus:ring-[#E63946]"
-                />
-              </div>
-              <button
-                type="submit"
-                data-testid="contact-submit-btn"
-                disabled={loading}
-                className="w-full bg-[#E63946] hover:bg-[#D62828] text-white font-body font-bold text-base px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-red-500/30 disabled:opacity-50 disabled:cursor-not-allowed"
-              >
-                {loading ? "Sending..." : "Send Message"}
-              </button>
-
-              {status === "success" && (
-                <p data-testid="contact-success-msg" className="font-body text-sm text-green-400 text-center">
-                  Message sent successfully! We'll get back to you soon.
-                </p>
-              )}
-              {status === "error" && (
-                <p data-testid="contact-error-msg" className="font-body text-sm text-red-400 text-center">
-                  Something went wrong. Please try calling us at (902) 441-7435.
-                </p>
-              )}
-            </form>
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              Call (902) 441-7435
+            </a>
+            <a
+              href="mailto:nonstopdrivingschool55555@gmail.com"
+              data-testid="contact-email-cta"
+              className="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 text-white font-body font-bold text-base px-8 py-4 rounded-full transition-all duration-300"
+            >
+              <Mail className="w-5 h-5" />
+              nonstopdrivingschool55555@gmail.com
+            </a>
           </div>
         </div>
       </div>
