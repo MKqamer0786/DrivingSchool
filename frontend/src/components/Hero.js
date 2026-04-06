@@ -19,8 +19,8 @@ const Hero = () => {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img
-          src="https://images.unsplash.com/photo-1569261661123-222fc297a459?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMHNjZW5pYyUyMHJvYWQlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzc1NDM0Njg5fDA&ixlib=rb-4.1.0&q=85"
-          alt="Scenic road landscape"
+          src="https://images.unsplash.com/photo-1635471426885-32dd6f5eab88?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwzfHxvcGVuJTIwcm9hZCUyMHN1bnJpc2UlMjBiZWF1dGlmdWwlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzc1NDM2Njg3fDA&ixlib=rb-4.1.0&q=85"
+          alt="Sunrise road landscape"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-white/30" />
