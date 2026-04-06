@@ -33,7 +33,7 @@ const Hero = () => {
       >
         <div className="max-w-3xl">
           <p className="uppercase tracking-[0.2em] text-xs font-bold text-[#E63946] mb-6 font-body">
-            Halifax's Premier Driving Academy
+            Nonstop Driving School
           </p>
           <h1 className="font-sans font-black text-5xl md:text-7xl lg:text-8xl tracking-tighter text-[#0A0A0A] leading-[0.9] mb-8">
             Master<br />the Road<span className="text-[#E63946]">.</span>
